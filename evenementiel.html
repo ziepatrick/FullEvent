@@ -2,7 +2,6 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <link rel="icon" type="image/png" href="images/favicon.png">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Événementiel | FULL EVENT COMMUNICATION</title>
   <link rel="stylesheet" href="css/style.css">
@@ -20,9 +19,11 @@
     .upcoming-box { background: linear-gradient(135deg, #FF5A00, #FF8C42); color: white; padding: 50px 40px; border-radius: 16px; text-align: center; margin: 40px 0; }
     .upcoming-box h2 { font-size: 36px; margin-bottom: 10px; }
     .upcoming-box p { font-size: 18px; opacity: .95; margin-bottom: 25px; }
-    .featured-gospel { display: flex; gap: 40px; align-items: center; background: #fff; padding: 40px; border-radius: 16px; box-shadow: 0 8px 30px rgba(0,0,0,.08); margin-bottom: 60px; flex-wrap: wrap; }
+    .featured-gospel { display: flex; gap: 40px; align-items: center; background: #fff; padding: 40px; border-radius: 16px; box-shadow: 0 8px 30px rgba(0,0,0,.08); margin-bottom: 40px; flex-wrap: wrap; }
     .featured-gospel img { max-width: 380px; border-radius: 12px; }
     .featured-gospel .text h3 { color: #FF5A00; font-size: 28px; margin-bottom: 15px; }
+    .events-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-bottom: 50px; }
+    @media (max-width: 768px) { .events-grid { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
@@ -51,13 +52,26 @@
     <h1 class="section-title" style="text-align:center; margin-bottom:15px;">Événementiel</h1>
     <p style="text-align:center; max-width:700px; margin:0 auto 50px; color:#555; font-size:18px;">Organisation, couverture visuelle et signalétique de vos événements. Découvrez nos réalisations.</p>
 
-    <!-- Featured ABIDJAN GOSPEL 4 -->
-    <div class="featured-gospel">
-      <img src="images/evenements/abidjan-gospel-4.jpg" alt="Abidjan Gospel Festival 4">
-      <div class="text">
-        <h3>Abidjan Gospel Festival</h3>
-        <p>FULL EVENT COMMUNICATION accompagne les grands événements culturels et gospel. Nous assurons la communication visuelle, la signalétique, les bâches de scène, les kakémonos et la couverture complète de vos manifestations.</p>
-        <p style="margin-top:15px;"><strong>Édition en préparation : Abidjan Gospel 4</strong></p>
+    <!-- Deux événements côte à côte -->
+    <div class="events-grid">
+      <!-- Abidjan Gospel -->
+      <div class="featured-gospel">
+        <img src="images/evenements/abidjan-gospel-4.jpg" alt="Abidjan Gospel Festival 4">
+        <div class="text">
+          <h3>Abidjan Gospel Festival</h3>
+          <p>FULL EVENT COMMUNICATION accompagne les grands événements culturels et gospel. Nous assurons la communication visuelle, la signalétique, les bâches de scène, les kakémonos et la couverture complète de vos manifestations.</p>
+          <p style="margin-top:15px;"><strong>Édition en préparation : Abidjan Gospel 4</strong></p>
+        </div>
+      </div>
+
+      <!-- JESUS Mon Tout -->
+      <div class="featured-gospel">
+        <img src="images/evenements/jesus-mon-tout-affiche.jpg" alt="JESUS Mon Tout">
+        <div class="text">
+          <h3>JESUS Mon Tout</h3>
+          <p>Action d’évangélisation et de distribution de kits alimentaires. FULL EVENT assure la conception et la production des supports de communication (sacs, tee-shirts, signalétique).</p>
+          <p style="margin-top:15px;"><strong>Évangélisons pour le Salut des Âmes</strong></p>
+        </div>
       </div>
     </div>
 
@@ -77,13 +91,13 @@
         <div class="slide"><img src="images/evenements/stage-1.jpg" alt="Scène Gospel"><div class="slide-caption">Abidjan Gospel Festival – Scène principale</div></div>
         <div class="slide"><img src="images/evenements/stage-2.jpg" alt="Chanteur"><div class="slide-caption">Performance live – Abidjan Gospel 3</div></div>
         <div class="slide"><img src="images/evenements/stage-3.jpg" alt="Scène de nuit"><div class="slide-caption">Concert de nuit – Scène illuminée</div></div>
-        <div class="slide"><img src="images/evenements/stage-4.jpg" alt="Groupe"><div class="slide-caption">Groupe musical sur scène</div></div>
-        <div class="slide"><img src="images/evenements/stage-5.jpg" alt="Spectacle"><div class="slide-caption">Abidjan Gospel Festival – Public</div></div>
-        <div class="slide"><img src="images/evenements/stage-6.jpg" alt="Artistes"><div class="slide-caption">Artistes en prestation</div></div>
-        <div class="slide"><img src="images/evenements/stage-7.jpg" alt="Scène complète"><div class="slide-caption">Installation complète de scène</div></div>
-        <div class="slide"><img src="images/evenements/stage-8.jpg" alt="Chanteur blanc"><div class="slide-caption">Prestation solo</div></div>
-        <div class="slide"><img src="images/evenements/stage-9.jpg" alt="Scène de nuit 2"><div class="slide-caption">Soirée Gospel</div></div>
-        <div class="slide"><img src="images/evenements/stage-10.jpg" alt="Scène jour"><div class="slide-caption">Préparation et installation</div></div>
+        <div class="slide"><img src="images/evenements/scene-nuit.jpg" alt="Scène de nuit"><div class="slide-caption">Événement de nuit – Installation</div></div>
+        <div class="slide"><img src="images/evenements/groupe-bleu-1.jpg" alt="Équipe JESUS Mon Tout"><div class="slide-caption">Équipe JESUS Mon Tout</div></div>
+        <div class="slide"><img src="images/evenements/groupe-bleu-2.jpg" alt="Distribution"><div class="slide-caption">Distribution de kits</div></div>
+        <div class="slide"><img src="images/evenements/distribution-1.jpg" alt="Distribution"><div class="slide-caption">Distribution alimentaire</div></div>
+        <div class="slide"><img src="images/evenements/distribution-3.jpg" alt="Bénéficiaires"><div class="slide-caption">Remise des kits</div></div>
+        <div class="slide"><img src="images/evenements/distribution-4.jpg" alt="Distribution"><div class="slide-caption">Action solidaire</div></div>
+        <div class="slide"><img src="images/evenements/distribution-5.jpg" alt="Bénéficiaires"><div class="slide-caption">Distribution de sacs</div></div>
       </div>
       <button class="slider-btn prev" onclick="moveSlide(-1)">&#10094;</button>
       <button class="slider-btn next" onclick="moveSlide(1)">&#10095;</button>
@@ -130,7 +144,6 @@
     slider.style.transform = `translateX(-${currentSlide * 100}%)`;
   }
 
-  // Auto-slide every 5 seconds
   setInterval(() => moveSlide(1), 5000);
 </script>
 </body>
