@@ -142,7 +142,7 @@ footer a:hover { color: var(--orange); }
   display: block;
   height: 3px;
   width: 100%;
-  background: #fff;
+  background: #FF5A00;   /* orange, visible sur fond clair */
   border-radius: 2px;
   transition: 0.3s;
 }
