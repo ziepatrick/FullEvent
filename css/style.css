@@ -152,6 +152,9 @@ footer a:hover { color: var(--orange); }
   .menu-toggle {
     display: flex;
   }
+  .menu-toggle span {
+    background: #FF5A00;
+  }
   .nav {
     position: absolute;
     top: 70px;
@@ -168,9 +171,15 @@ footer a:hover { color: var(--orange); }
     display: flex;
   }
   .nav a {
-    padding: 12px 0;
+    color: white !important;
+    padding: 14px 0;
     width: 100%;
     text-align: center;
+    font-size: 1.1rem;
+  }
+  .nav a.active,
+  .nav a:hover {
+    color: #FF5A00 !important;
   }
   .header-inner {
     position: relative;
