@@ -151,5 +151,14 @@
 
   setInterval(() => moveSlide(1), 5000);
 </script>
+  <script>
+  const toggle = document.querySelector('.menu-toggle');
+  const nav = document.querySelector('.nav');
+  if (toggle && nav) {
+    toggle.addEventListener('click', () => {
+      nav.classList.toggle('active');
+    });
+  }
+</script>
 </body>
 </html>
