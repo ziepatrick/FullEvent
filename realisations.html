@@ -11,7 +11,7 @@
     .gallery-section { margin-bottom: 80px; }
     .gallery-section h2 { color: #FF5A00; margin-bottom: 25px; font-size: 32px; border-bottom: 3px solid #FF5A00; padding-bottom: 10px; display: inline-block; }
     .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 18px; }
-    .gallery-grid img { width: 100%; height: 220px; object-fit: cover; border-radius: 12px; cursor: pointer; box-shadow: 0 4px 15px rgba(0,0,0,.12); transition: all .3s ease; }
+    .gallery-grid img { width: 100%; height: auto; max-height: 500px; object-fit: contain; border-radius: 12px; cursor: pointer; box-shadow: 0 4px 15px rgba(0,0,0,.12); transition: all .3s ease; background: #f5f5f5; }
     .gallery-grid img:hover { transform: scale(1.05); box-shadow: 0 10px 25px rgba(0,0,0,.25); }
 
     .lightbox { display: none; position: fixed; z-index: 99999; left: 0; top: 0; width: 100%; height: 100%; background: rgba(0,0,0,.95); align-items: center; justify-content: center; }
